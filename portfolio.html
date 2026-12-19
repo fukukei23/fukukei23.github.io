@@ -143,11 +143,11 @@ a.gl { color: inherit; text-decoration: underline dotted; text-decoration-color:
       <ul>
         <li><a class="gl" href="#gl-tailscale">Tailscale VPN</a> + mosh（Moshiアプリ）+ <a class="gl" href="#gl-tmux">tmux</a> でスマホから Claude Code CLI を操作（SSHは予備経路）</li>
         <li>外出先の隙間時間でもAI開発セッションを継続可能</li>
-        <li>知見をガイド16リポジトリ（60冊）として GitHub Pages で公開（モバイル最適化）</li>
+        <li>知見を公開ガイド60タイトル（guidesハブ49冊+外部独立12サイト・2026-12実測）として GitHub Pages で公開（モバイル最適化）</li>
       </ul>
     </div>
     <div class="card">
-      <h3>公開ガイド16リポジトリ（60冊） — 実践知識の体系化</h3>
+      <h3>公開ガイド60タイトル（guidesハブ49冊+外部独立12サイト） — 実践知識の体系化</h3>
       <ul>
         <li>Claude Code / Git / tmux / WSL2 / Tailscale / Python / Docker / MCP</li>
         <li>OpenClaw運用5冊 / トラブルシューティング / セキュリティ</li>
@@ -162,7 +162,7 @@ a.gl { color: inherit; text-decoration: underline dotted; text-decoration-color:
       <li><b>プロジェクトの全ライフサイクルを一貫管理</b>: 要件→計画→実装→意思決定→成果→残課題→次アクション→handoff（引継ぎ）の循環を、セッションを跨いでも迷子なく回し続ける</li>
       <li><b>知識の資産化（複利）</b>: 積み上げた判断・スキル・運用ルールが再利用可能な資産として結晶化 — 新プロジェクトをゼロから考えず速く立ち上げる</li>
       <li><b>規模の実績</b>: 判断記録（AIエージェントへの意思決定ログ） <b>1,300+件</b>（30+プロジェクト分・2026-08実測）/ handoff（作業引き継ぎ記録） <b>490+件</b> / 自作スキル <b>30+個</b>（導入含め全117スキル運用） / 日次運用 <b>140+日分</b></li>
-      <li><b>公開ガイド16リポジトリは本SSOTから派生生成</b>（convert.py経由）— 非公開の知識基盤が実運用されていることの公開証拠</li>
+      <li><b>公開ガイド60タイトルは本SSOTから派生生成</b>（convert.py経由）— 非公開の知識基盤が実運用されていることの公開証拠</li>
       <li>副次: pre-commit / detect-secrets / 破壊コマンドガード等の安全弁で運用品質を担保</li>
     </ul>
   </div>
@@ -307,10 +307,10 @@ a.gl { color: inherit; text-decoration: underline dotted; text-decoration-color:
   <tr><td>X自動投稿パイプライン</td><td>X（旧Twitter）自動投稿・<a class="gl" href="#gl-oauth">OAuth1</a>永続化・信頼度自動承認・72h SLA（設計・開発中・非公開リポジトリ）</td><td>非公開</td></tr>
   <tr><td>RAG検索エンジン（ssot-search v2）</td><td>個人知識ベース4,000+文書向けの本格<a class="gl" href="#gl-rag">RAG</a>検索。見出し単位チャンキング・日本語意味検索（ruri-v3 + <a class="gl" href="#gl-chromadb">ChromaDB</a>）・ベクトル+字句の<a class="gl" href="#gl-hybrid">ハイブリッド検索</a>・30分毎の差分インデックス更新・外部LLM生成テストセット39問による3条件精度評価（<a class="gl" href="#gl-recall">Recall@5</a> 0.026→0.744）</td><td>非公開（詳細は面談で説明可能）</td></tr>
   <tr><td>Zenn自動投稿パイプライン</td><td><a class="gl" href="#gl-gha">GitHub Actions</a>（discover.yml / publish.yml）でトピック自動発掘 → 記事公開を連鎖自動化（公開リポジトリ・稼働中）</td><td><a href="https://github.com/fukukei23/zenn">GitHub</a></td></tr>
-  <tr><td>公開ガイドサイト4本</td><td><a href="https://fukukei23.github.io/claude-code-guide/">Claude Code Guide</a>（12章） / <a href="https://fukukei23.github.io/openclaw-stack-guide/">OpenClaw Stack Guide</a>（11章） / <a href="https://fukukei23.github.io/loop-engineering-guide/operation.html">Loop Engineering Guide</a>（自律開発ループ） / <a href="https://fukukei23.github.io/claude-code-textbook/">Claude Code Textbook</a>（全てGitHub Pages・モバイル対応）</td><td><a href="https://fukukei23.github.io/guides/">GitHub Pages</a></td></tr>
+  <tr><td>公開ガイドサイト（抜粋4本・計12本）</td><td><a href="https://fukukei23.github.io/claude-code-guide/">Claude Code Guide</a>（12章） / <a href="https://fukukei23.github.io/openclaw-stack-guide/">OpenClaw Stack Guide</a>（11章） / <a href="https://fukukei23.github.io/loop-engineering-guide/operation.html">Loop Engineering Guide</a>（自律開発ループ） / <a href="https://fukukei23.github.io/claude-code-textbook/">Claude Code Textbook</a>（全てGitHub Pages・モバイル対応）</td><td><a href="https://fukukei23.github.io/guides/">GitHub Pages</a></td></tr>
   <tr><td>Zenn技術記事</td><td>公開済み + 連載中（AIエージェント / Claude Code / MCP / LLM運用等）</td><td><a href="https://zenn.dev/fukukei23">zenn.dev/fukukei23</a></td></tr>
   <tr><td>他プロジェクト</td><td>contextforge / orchestrix 等20+</td><td><a href="https://github.com/fukukei23">GitHub</a></td></tr>
-  <tr><td>開発環境ガイド（guidesハブ・50冊）</td><td>SSH / Tailscale / tmux / Docker等のクイックリファレンスガイド。スマホブラウザ最適化済み</td><td><a href="https://fukukei23.github.io/guides/">GitHub Pages</a></td></tr>
+  <tr><td>開発環境ガイド（guidesハブ・49冊）</td><td>SSH / Tailscale / tmux / Docker等のクイックリファレンスガイド。スマホブラウザ最適化済み</td><td><a href="https://fukukei23.github.io/guides/">GitHub Pages</a></td></tr>
 </table>
 
 <h2>資格・認定</h2>
